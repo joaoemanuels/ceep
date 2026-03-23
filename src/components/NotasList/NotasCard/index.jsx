@@ -1,0 +1,18 @@
+import React, { Component } from "react";
+
+import "./notas-card.styles.css";
+
+class NotasCard extends Component {
+	render() {
+		return (
+			<section className="card-nota">
+				<header className="card-nota_cabecalho">
+					<h3 className="card-nota_titulo">Titulo</h3>
+				</header>
+				<p className="card-nota_texto">escreva sua nota </p>
+			</section>
+		);
+	}
+}
+
+export default NotasCard;

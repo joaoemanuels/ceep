@@ -1,33 +1,20 @@
-import React, { Component } from "react";
+import { Component } from "react";
+import NotasCard from "./NotasCard";
+
+import "./notas-list.styles.css";
 
 class NotasList extends Component {
 	render() {
 		return (
-			<ul>
-				<li>
-					<section>
-						<header>
-							<h3>Titulo</h3>
-						</header>
-						<p>escreva sua nota </p>
-					</section>
-				</li>
-				<li>
-					<section>
-						<header>
-							<h3>Titulo</h3>
-						</header>
-						<p>escreva sua nota </p>
-					</section>
-				</li>
-				<li>
-					<section>
-						<header>
-							<h3>Titulo</h3>
-						</header>
-						<p>escreva sua nota </p>
-					</section>
-				</li>
+			<ul className="list-notas">
+				{Array.of("Trabalho", "Trabalho", "Estudos").map((categoria, index) => {
+					return (
+						<li className="list-notas_item" key={index}>
+							<div>{categoria}</div>
+							<NotasCard />
+						</li>
+					);
+				})}
 			</ul>
 		);
 	}
