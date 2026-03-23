@@ -7,11 +7,10 @@ class NotasList extends Component {
 	render() {
 		return (
 			<ul className="list-notas">
-				{Array.of("Trabalho", "Trabalho", "Estudos").map((categoria, index) => {
+				{this.props.notas.map((nota, index) => {
 					return (
 						<li className="list-notas_item" key={index}>
-							<div>{categoria}</div>
-							<NotasCard />
+							<NotasCard titulo={nota.titulo} text={nota.texto} />
 						</li>
 					);
 				})}

@@ -7,9 +7,9 @@ class NotasCard extends Component {
 		return (
 			<section className="card-nota">
 				<header className="card-nota_cabecalho">
-					<h3 className="card-nota_titulo">Titulo</h3>
+					<h3 className="card-nota_titulo">{this.props.titulo}</h3>
 				</header>
-				<p className="card-nota_texto">escreva sua nota </p>
+				<p className="card-nota_texto">{this.props.text} </p>
 			</section>
 		);
 	}

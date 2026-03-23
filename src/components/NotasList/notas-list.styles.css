@@ -1,4 +1,9 @@
 .list-notas {
+	width: 60%;
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	height: fit-content;
 }
 
 .list-notas_item {
